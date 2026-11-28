@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
 where applicable.
 
+## 1.4.5 — 2026-11-28
+
+- Update the locked Symfony components to 8.1.12 for the November 25 security advisories.
+
 ## 1.4.4 — 2026-11-23
 
 - HTTP Client: a request answered by a `pre_http_request` filter no longer leaves an open entry behind, so the next real request to the same method and URL shows its own duration instead of one counted from the short-circuited call. The recorder now runs at priority 999999 to see the final preempt value.

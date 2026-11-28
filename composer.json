@@ -14,7 +14,7 @@
         "php": "^8.5",
         "ext-json": "*",
         "symfony/filesystem": "^8.1.11",
-        "sympress/kernel": "^1.1.1"
+        "sympress/kernel": "^1.1.19"
     },
     "require-dev": {
         "brain/monkey": "^2.6",
