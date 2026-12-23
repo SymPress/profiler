@@ -7266,19 +7266,20 @@
         },
         {
             "name": "sympress/qa",
-            "version": "v0.1.3",
+            "version": "v0.1.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/SymPress/qa.git",
-                "reference": "80015ae4a011aeed3bfe79825be96773a3059764"
+                "reference": "1f724a383eb6db072562d8d65409e220fcc8e168"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/SymPress/qa/zipball/80015ae4a011aeed3bfe79825be96773a3059764",
-                "reference": "80015ae4a011aeed3bfe79825be96773a3059764",
+                "url": "https://api.github.com/repos/SymPress/qa/zipball/1f724a383eb6db072562d8d65409e220fcc8e168",
+                "reference": "1f724a383eb6db072562d8d65409e220fcc8e168",
                 "shasum": ""
             },
             "require": {
+                "composer-runtime-api": "^2.0",
                 "php": "^8.5",
                 "phpstan/extension-installer": "^1.4",
                 "phpstan/phpstan": "^2.2",
@@ -7286,7 +7287,7 @@
                 "phpstan/phpstan-phpunit": "^2.0",
                 "phpunit/phpunit": "^10.5 || ^11.5 || ^13.0",
                 "symfony/console": "^8.0",
-                "symfony/filesystem": "^8.0",
+                "symfony/filesystem": "^8.1.11",
                 "symfony/process": "^8.0.5",
                 "sympress/coding-standards": "^1.1.1",
                 "szepeviktor/phpstan-wordpress": "^2.0"
@@ -7314,9 +7315,10 @@
             "description": "Shared QA tooling for SymPress packages.",
             "support": {
                 "issues": "https://github.com/SymPress/qa/issues",
-                "source": "https://github.com/SymPress/qa/tree/v0.1.3"
+                "source": "https://github.com/SymPress/qa/tree/v0.1.8"
             },
-            "time": "2026-10-09T11:33:59+00:00"
+            "time": "2026-12-23T02:06:24+00:00",
+            "published-time": "2026-12-23T02:06:33+00:00"
         },
         {
             "name": "szepeviktor/phpstan-wordpress",
