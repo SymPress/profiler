@@ -4,3 +4,7 @@ parameters:
         - src
     bootstrapFiles:
         - tests/Support/TestEnvironment.php
+
+rules:
+    # Shared rule: wpdb only runs constant or prepared SQL.
+    - SymPress\Qa\PHPStan\Rules\PreparedSqlRule
